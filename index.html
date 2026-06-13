@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ChordCraft Progressions</title>
+    <meta
+      name="description"
+      content="Explore chord progressions for guitar, ukulele, and piano with tabs, diagrams, and piano key highlights."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar" aria-label="Primary">
+        <a class="brand" href="#top" aria-label="ChordCraft home">
+          <span class="brand-mark">CC</span>
+          <span>ChordCraft</span>
+        </a>
+        <div class="nav-links">
+          <a href="#builder">Builder</a>
+          <a href="#instruments">Instruments</a>
+          <a href="#practice">Practice</a>
+        </div>
+      </nav>
+
+      <section id="top" class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Guitar tabs • Ukulele tabs • Piano voicings</p>
+          <h1>Build chord progressions you can play right away.</h1>
+          <p class="lede">
+            Pick a key, choose a musical feel, and instantly see chord names,
+            fretboard tabs, and piano keys for every chord in the progression.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#builder">Start building</a>
+            <a class="button secondary" href="#practice">Practice tips</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Featured progression preview">
+          <span class="card-kicker">Featured progression</span>
+          <div class="progression-display" id="heroProgression">C • G • Am • F</div>
+          <p>Classic I-V-vi-IV shapes shown across all three instruments.</p>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="builder" class="panel builder-panel" aria-labelledby="builder-title">
+        <div class="section-heading">
+          <p class="eyebrow">Progression builder</p>
+          <h2 id="builder-title">Choose your musical starting point.</h2>
+          <p>
+            Select a key and a progression. Each chord updates below with
+            practical fingerings and piano notes.
+          </p>
+        </div>
+
+        <form class="controls" aria-label="Chord progression controls">
+          <label>
+            Key
+            <select id="keySelect"></select>
+          </label>
+          <label>
+            Progression
+            <select id="progressionSelect"></select>
+          </label>
+          <label>
+            Instrument focus
+            <select id="instrumentSelect">
+              <option value="guitar">Guitar</option>
+              <option value="ukulele">Ukulele</option>
+              <option value="piano">Piano</option>
+            </select>
+          </label>
+        </form>
+
+        <div class="current-progression" aria-live="polite">
+          <p class="eyebrow" id="romanProgression">I - V - vi - IV</p>
+          <h3 id="currentProgression">C • G • Am • F</h3>
+          <p id="progressionDescription">
+            A bright pop progression that balances lift and resolution.
+          </p>
+        </div>
+      </section>
+
+      <section id="instruments" class="instrument-section" aria-labelledby="instruments-title">
+        <div class="section-heading">
+          <p class="eyebrow">Instrument tabs</p>
+          <h2 id="instruments-title">See every chord on your instrument.</h2>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Instrument chord views">
+          <button class="tab-button active" type="button" role="tab" aria-selected="true" data-instrument="guitar">
+            Guitar
+          </button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-instrument="ukulele">
+            Ukulele
+          </button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-instrument="piano">
+            Piano
+          </button>
+        </div>
+
+        <div class="instrument-meta" id="instrumentMeta"></div>
+        <div class="chord-grid" id="chordGrid"></div>
+      </section>
+
+      <section id="practice" class="practice panel" aria-labelledby="practice-title">
+        <div>
+          <p class="eyebrow">Practice loop</p>
+          <h2 id="practice-title">Turn the progression into music.</h2>
+          <p>
+            Keep a steady pulse, change chords slowly at first, then add rhythm
+            once the finger movement feels automatic.
+          </p>
+        </div>
+        <ol class="practice-list">
+          <li>
+            <strong>Count four beats per chord.</strong>
+            Strum or play whole notes while saying the chord names out loud.
+          </li>
+          <li>
+            <strong>Use common tones.</strong>
+            On piano, keep shared notes under the same fingers when possible.
+          </li>
+          <li>
+            <strong>Add rhythm last.</strong>
+            Try down-down-up-up-down-up after the chord changes are clean.
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>ChordCraft Progressions • Built for guitar, ukulele, and piano practice.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
